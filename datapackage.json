@@ -177,8 +177,8 @@
         "color": {
           "legend": true,
           "range": [
-            "#1d4ed8",
-            "#93c5fd"
+            "#111827",
+            "#8b929d"
           ]
         },
         "marks": [
