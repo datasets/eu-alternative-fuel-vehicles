@@ -1,0 +1,2143 @@
+country,year,fuel,plug_in,vehicles
+EU27,2008,Battery electric,true,4341
+EU27,2008,LPG,false,4937472
+EU27,2008,CNG,false,631911
+EU27,2009,Battery electric,true,5024
+EU27,2009,LPG,false,5427345
+EU27,2009,CNG,false,777133
+EU27,2010,Battery electric,true,5975
+EU27,2010,Plug-in hybrid,true,36
+EU27,2010,Hydrogen,false,1
+EU27,2010,LPG,false,5923836
+EU27,2010,CNG,false,844561
+EU27,2011,Battery electric,true,20760
+EU27,2011,Plug-in hybrid,true,184
+EU27,2011,Hydrogen,false,2
+EU27,2011,LPG,false,6247860
+EU27,2011,CNG,false,878336
+EU27,2012,Battery electric,true,32820
+EU27,2012,Plug-in hybrid,true,3715
+EU27,2012,Hydrogen,false,1
+EU27,2012,LPG,false,6542359
+EU27,2012,CNG,false,960325
+EU27,2013,Battery electric,true,57791
+EU27,2013,Plug-in hybrid,true,32468
+EU27,2013,Hydrogen,false,23
+EU27,2013,LPG,false,6878791
+EU27,2013,CNG,false,1031637
+EU27,2014,Battery electric,true,93670
+EU27,2014,Plug-in hybrid,true,56699
+EU27,2014,Hydrogen,false,58
+EU27,2014,LPG,false,7035151
+EU27,2014,CNG,false,1118967
+EU27,2015,Battery electric,true,144653
+EU27,2015,Plug-in hybrid,true,125640
+EU27,2015,Hydrogen,false,251
+EU27,2015,LPG,false,7214868
+EU27,2015,CNG,false,1185794
+EU27,2015,LNG,false,1
+EU27,2016,Battery electric,true,202156
+EU27,2016,Plug-in hybrid,true,189396
+EU27,2016,Hydrogen,false,528
+EU27,2016,LPG,false,7402976
+EU27,2016,CNG,false,1216400
+EU27,2016,LNG,false,87
+EU27,2017,Battery electric,true,292901
+EU27,2017,Plug-in hybrid,true,255073
+EU27,2017,Hydrogen,false,717
+EU27,2017,LPG,false,7454489
+EU27,2017,CNG,false,1241937
+EU27,2017,LNG,false,1703
+EU27,2018,Battery electric,true,440202
+EU27,2018,Plug-in hybrid,true,350263
+EU27,2018,Hydrogen,false,994
+EU27,2018,LPG,false,7836339
+EU27,2018,CNG,false,1297546
+EU27,2018,LNG,false,23
+EU27,2019,Battery electric,true,698500
+EU27,2019,Plug-in hybrid,true,473335
+EU27,2019,Hydrogen,false,1441
+EU27,2019,LPG,false,7969106
+EU27,2019,CNG,false,1343469
+EU27,2019,LNG,false,19
+EU27,2020,Battery electric,true,1219147
+EU27,2020,Plug-in hybrid,true,953271
+EU27,2020,Hydrogen,false,2090
+EU27,2020,LPG,false,7965833
+EU27,2020,CNG,false,1380622
+EU27,2020,LNG,false,16
+EU27,2021,Battery electric,true,2170092
+EU27,2021,Plug-in hybrid,true,1798971
+EU27,2021,Hydrogen,false,2934
+EU27,2021,LPG,false,7995784
+EU27,2021,CNG,false,1376448
+EU27,2021,LNG,false,12
+EU27,2022,Battery electric,true,3311469
+EU27,2022,Plug-in hybrid,true,2633328
+EU27,2022,Hydrogen,false,4212
+EU27,2022,LPG,false,8078013
+EU27,2022,CNG,false,1385145
+EU27,2022,LNG,false,68
+EU27,2023,Battery electric,true,4742313
+EU27,2023,Plug-in hybrid,true,3328008
+EU27,2023,Hydrogen,false,4314
+EU27,2023,LPG,false,8284916
+EU27,2023,CNG,false,1400033
+EU27,2023,LNG,false,55
+EU27,2024,Battery electric,true,6176780
+EU27,2024,Plug-in hybrid,true,3992264
+EU27,2024,Hydrogen,false,4621
+EU27,2024,LPG,false,8465566
+EU27,2024,CNG,false,1288812
+EU27,2024,LNG,false,55
+EU27,2025,Battery electric,true,8159489
+EU27,2025,Plug-in hybrid,true,4970578
+EU27,2025,Hydrogen,false,4963
+EU27,2025,LPG,false,7527807
+EU27,2025,CNG,false,1259242
+EU27,2025,LNG,false,55
+EU27,2026,Battery electric,true,10230677
+EU27,2026,Plug-in hybrid,true,5935838
+EU27,2026,Hydrogen,false,5221
+EU27,2026,LPG,false,7709211
+EU27,2026,CNG,false,1256424
+EU27,2026,LNG,false,53
+Austria,2009,Battery electric,true,328
+Austria,2010,Battery electric,true,422
+Austria,2011,Battery electric,true,1124
+Austria,2011,CNG,false,2670
+Austria,2012,Battery electric,true,1817
+Austria,2012,Plug-in hybrid,true,141
+Austria,2012,CNG,false,3109
+Austria,2013,Battery electric,true,2689
+Austria,2013,Plug-in hybrid,true,408
+Austria,2013,CNG,false,4582
+Austria,2014,Battery electric,true,4205
+Austria,2014,Plug-in hybrid,true,776
+Austria,2014,Hydrogen,false,3
+Austria,2014,CNG,false,5262
+Austria,2015,Battery electric,true,6101
+Austria,2015,Plug-in hybrid,true,1512
+Austria,2015,Hydrogen,false,6
+Austria,2015,CNG,false,6097
+Austria,2016,Battery electric,true,10540
+Austria,2016,Plug-in hybrid,true,2287
+Austria,2016,Hydrogen,false,13
+Austria,2016,LPG,false,497
+Austria,2016,CNG,false,6833
+Austria,2017,Battery electric,true,16329
+Austria,2017,Plug-in hybrid,true,3948
+Austria,2017,Hydrogen,false,19
+Austria,2017,LPG,false,503
+Austria,2017,CNG,false,6954
+Austria,2018,Battery electric,true,22972
+Austria,2018,Plug-in hybrid,true,5710
+Austria,2018,Hydrogen,false,24
+Austria,2018,LPG,false,502
+Austria,2018,CNG,false,7387
+Austria,2019,Battery electric,true,32128
+Austria,2019,Plug-in hybrid,true,8042
+Austria,2019,Hydrogen,false,41
+Austria,2019,LPG,false,534
+Austria,2019,CNG,false,7539
+Austria,2020,Battery electric,true,47837
+Austria,2020,Plug-in hybrid,true,15237
+Austria,2020,Hydrogen,false,45
+Austria,2020,LPG,false,557
+Austria,2020,CNG,false,7404
+Austria,2021,Battery electric,true,82166
+Austria,2021,Plug-in hybrid,true,29021
+Austria,2021,Hydrogen,false,55
+Austria,2021,LPG,false,594
+Austria,2021,CNG,false,7077
+Austria,2022,Battery electric,true,117807
+Austria,2022,Plug-in hybrid,true,41580
+Austria,2022,Hydrogen,false,62
+Austria,2022,LPG,false,626
+Austria,2022,CNG,false,6739
+Austria,2023,Battery electric,true,166074
+Austria,2023,Plug-in hybrid,true,56864
+Austria,2023,Hydrogen,false,67
+Austria,2023,LPG,false,648
+Austria,2023,CNG,false,6214
+Austria,2024,Battery electric,true,214115
+Austria,2024,Plug-in hybrid,true,74768
+Austria,2024,Hydrogen,false,62
+Austria,2024,LPG,false,620
+Austria,2024,CNG,false,5562
+Austria,2025,Battery electric,true,275150
+Austria,2025,Plug-in hybrid,true,105555
+Austria,2025,Hydrogen,false,53
+Austria,2025,LPG,false,631
+Austria,2025,CNG,false,4974
+Austria,2026,Battery electric,true,339656
+Austria,2026,Plug-in hybrid,true,132917
+Austria,2026,Hydrogen,false,50
+Austria,2026,LPG,false,612
+Austria,2026,CNG,false,4463
+Austria,2026,LNG,false,0
+Belgium,2008,Battery electric,true,68
+Belgium,2008,LPG,false,56678
+Belgium,2008,CNG,false,96
+Belgium,2009,Battery electric,true,71
+Belgium,2009,LPG,false,52666
+Belgium,2009,CNG,false,140
+Belgium,2010,Battery electric,true,98
+Belgium,2010,Hydrogen,false,1
+Belgium,2010,LPG,false,47728
+Belgium,2010,CNG,false,191
+Belgium,2011,Battery electric,true,240
+Belgium,2011,Plug-in hybrid,true,16
+Belgium,2011,Hydrogen,false,2
+Belgium,2011,LPG,false,40343
+Belgium,2011,CNG,false,230
+Belgium,2012,Battery electric,true,977
+Belgium,2012,Plug-in hybrid,true,338
+Belgium,2012,Hydrogen,false,1
+Belgium,2012,LPG,false,39884
+Belgium,2012,CNG,false,444
+Belgium,2013,Battery electric,true,1349
+Belgium,2013,Plug-in hybrid,true,359
+Belgium,2013,Hydrogen,false,1
+Belgium,2013,LPG,false,33590
+Belgium,2013,CNG,false,536
+Belgium,2014,Battery electric,true,2314
+Belgium,2014,Plug-in hybrid,true,1159
+Belgium,2014,Hydrogen,false,2
+Belgium,2014,LPG,false,30835
+Belgium,2014,CNG,false,945
+Belgium,2015,Battery electric,true,3445
+Belgium,2015,Plug-in hybrid,true,4098
+Belgium,2015,Hydrogen,false,9
+Belgium,2015,LPG,false,28304
+Belgium,2015,CNG,false,1372
+Belgium,2016,Battery electric,true,5058
+Belgium,2016,Plug-in hybrid,true,11422
+Belgium,2016,Hydrogen,false,21
+Belgium,2016,LPG,false,26133
+Belgium,2016,CNG,false,1894
+Belgium,2017,Battery electric,true,9328
+Belgium,2017,Plug-in hybrid,true,22273
+Belgium,2017,Hydrogen,false,32
+Belgium,2017,LPG,false,24664
+Belgium,2017,CNG,false,3454
+Belgium,2018,Battery electric,true,10263
+Belgium,2018,Plug-in hybrid,true,33005
+Belgium,2018,Hydrogen,false,42
+Belgium,2018,LPG,false,23607
+Belgium,2018,CNG,false,8123
+Belgium,2019,Battery electric,true,16711
+Belgium,2019,Plug-in hybrid,true,42001
+Belgium,2019,Hydrogen,false,42
+Belgium,2019,LPG,false,22537
+Belgium,2019,CNG,false,8771
+Belgium,2020,Battery electric,true,25799
+Belgium,2020,Plug-in hybrid,true,75013
+Belgium,2020,Hydrogen,false,65
+Belgium,2020,LPG,false,23151
+Belgium,2020,CNG,false,12351
+Belgium,2021,Battery electric,true,43357
+Belgium,2021,Plug-in hybrid,true,123501
+Belgium,2021,Hydrogen,false,86
+Belgium,2021,LPG,false,23384
+Belgium,2021,CNG,false,14399
+Belgium,2022,Battery electric,true,75951
+Belgium,2022,Plug-in hybrid,true,183122
+Belgium,2022,Hydrogen,false,106
+Belgium,2022,LPG,false,26059
+Belgium,2022,CNG,false,14878
+Belgium,2023,Battery electric,true,144118
+Belgium,2023,Plug-in hybrid,true,265589
+Belgium,2023,Hydrogen,false,108
+Belgium,2023,LPG,false,28700
+Belgium,2023,CNG,false,15605
+Belgium,2024,Battery electric,true,263187
+Belgium,2024,Plug-in hybrid,true,326612
+Belgium,2024,Hydrogen,false,110
+Belgium,2024,LPG,false,31088
+Belgium,2024,CNG,false,16233
+Belgium,2025,Battery electric,true,458742
+Belgium,2025,Plug-in hybrid,true,391964
+Belgium,2025,Hydrogen,false,111
+Belgium,2025,LPG,false,33569
+Belgium,2025,CNG,false,16167
+Belgium,2026,Battery electric,true,575437
+Belgium,2026,Plug-in hybrid,true,413124
+Belgium,2026,Hydrogen,false,110
+Belgium,2026,LPG,false,34186
+Belgium,2026,CNG,false,16005
+Belgium,2026,LNG,false,0
+Bulgaria,2008,LPG,false,145916
+Bulgaria,2008,CNG,false,4400
+Bulgaria,2009,LPG,false,145916
+Bulgaria,2009,CNG,false,5600
+Bulgaria,2010,LPG,false,145916
+Bulgaria,2010,CNG,false,6800
+Bulgaria,2011,LPG,false,145916
+Bulgaria,2011,CNG,false,8000
+Bulgaria,2012,Battery electric,true,104
+Bulgaria,2012,Plug-in hybrid,true,4
+Bulgaria,2012,LPG,false,145916
+Bulgaria,2012,CNG,false,9700
+Bulgaria,2013,Battery electric,true,124
+Bulgaria,2013,Plug-in hybrid,true,4
+Bulgaria,2013,LPG,false,145916
+Bulgaria,2013,CNG,false,11400
+Bulgaria,2014,Battery electric,true,181
+Bulgaria,2014,Plug-in hybrid,true,6
+Bulgaria,2014,LPG,false,145916
+Bulgaria,2014,CNG,false,12600
+Bulgaria,2015,Battery electric,true,226
+Bulgaria,2015,Plug-in hybrid,true,24
+Bulgaria,2015,LPG,false,145916
+Bulgaria,2015,CNG,false,14668
+Bulgaria,2016,Battery electric,true,273
+Bulgaria,2016,Plug-in hybrid,true,31
+Bulgaria,2016,LPG,false,145916
+Bulgaria,2016,CNG,false,16716
+Bulgaria,2017,Battery electric,true,448
+Bulgaria,2017,Plug-in hybrid,true,133
+Bulgaria,2017,LPG,false,148271
+Bulgaria,2017,CNG,false,18261
+Bulgaria,2018,Battery electric,true,787
+Bulgaria,2018,Plug-in hybrid,true,252
+Bulgaria,2018,LPG,false,163824
+Bulgaria,2018,CNG,false,21019
+Bulgaria,2019,Battery electric,true,1290
+Bulgaria,2019,Plug-in hybrid,true,662
+Bulgaria,2019,LPG,false,172400
+Bulgaria,2019,CNG,false,23519
+Bulgaria,2020,Battery electric,true,2051
+Bulgaria,2020,Plug-in hybrid,true,960
+Bulgaria,2020,LPG,false,178000
+Bulgaria,2020,CNG,false,24829
+Bulgaria,2021,Battery electric,true,3496
+Bulgaria,2021,Plug-in hybrid,true,1301
+Bulgaria,2021,LPG,false,178080
+Bulgaria,2021,CNG,false,24829
+Bulgaria,2022,Battery electric,true,6424
+Bulgaria,2022,Plug-in hybrid,true,1897
+Bulgaria,2022,LPG,false,176574
+Bulgaria,2022,CNG,false,24829
+Bulgaria,2023,Battery electric,true,11744
+Bulgaria,2023,Plug-in hybrid,true,3240
+Bulgaria,2023,Hydrogen,false,1
+Bulgaria,2023,LPG,false,175927
+Bulgaria,2023,CNG,false,24506
+Bulgaria,2024,Battery electric,true,19691
+Bulgaria,2024,Plug-in hybrid,true,6243
+Bulgaria,2024,Hydrogen,false,1
+Bulgaria,2024,LPG,false,174005
+Bulgaria,2024,CNG,false,21578
+Bulgaria,2025,Battery electric,true,22536
+Bulgaria,2025,Plug-in hybrid,true,6830
+Bulgaria,2025,Hydrogen,false,1
+Bulgaria,2025,LPG,false,173206
+Bulgaria,2025,CNG,false,19467
+Bulgaria,2026,Battery electric,true,26352
+Bulgaria,2026,Plug-in hybrid,true,8059
+Bulgaria,2026,Hydrogen,false,1
+Bulgaria,2026,LPG,false,172963
+Bulgaria,2026,CNG,false,19272
+Bulgaria,2026,LNG,false,0
+Croatia,2008,Battery electric,true,1
+Croatia,2008,LPG,false,39000
+Croatia,2009,Battery electric,true,1
+Croatia,2009,LPG,false,46000
+Croatia,2010,Battery electric,true,3
+Croatia,2010,LPG,false,47000
+Croatia,2011,Battery electric,true,7
+Croatia,2011,LPG,false,48000
+Croatia,2012,Battery electric,true,13
+Croatia,2012,LPG,false,49000
+Croatia,2012,CNG,false,66
+Croatia,2013,Battery electric,true,24
+Croatia,2013,Plug-in hybrid,true,12
+Croatia,2013,LPG,false,51000
+Croatia,2013,CNG,false,219
+Croatia,2014,Battery electric,true,39
+Croatia,2014,Plug-in hybrid,true,33
+Croatia,2014,LPG,false,52000
+Croatia,2014,CNG,false,203
+Croatia,2015,Battery electric,true,164
+Croatia,2015,Plug-in hybrid,true,70
+Croatia,2015,LPG,false,54742
+Croatia,2015,CNG,false,202
+Croatia,2016,Battery electric,true,286
+Croatia,2016,Plug-in hybrid,true,96
+Croatia,2016,LPG,false,59649
+Croatia,2016,CNG,false,171
+Croatia,2017,Battery electric,true,350
+Croatia,2017,Plug-in hybrid,true,132
+Croatia,2017,LPG,false,61314
+Croatia,2017,CNG,false,218
+Croatia,2018,Battery electric,true,556
+Croatia,2018,Plug-in hybrid,true,230
+Croatia,2018,LPG,false,61558
+Croatia,2018,CNG,false,229
+Croatia,2019,Battery electric,true,858
+Croatia,2019,Plug-in hybrid,true,352
+Croatia,2019,LPG,false,60576
+Croatia,2019,CNG,false,229
+Croatia,2020,Battery electric,true,1492
+Croatia,2020,Plug-in hybrid,true,553
+Croatia,2020,LPG,false,60600
+Croatia,2020,CNG,false,229
+Croatia,2021,Battery electric,true,3232
+Croatia,2021,Plug-in hybrid,true,1181
+Croatia,2021,LPG,false,58479
+Croatia,2021,CNG,false,229
+Croatia,2022,Battery electric,true,5100
+Croatia,2022,Plug-in hybrid,true,2544
+Croatia,2022,LPG,false,56505
+Croatia,2022,CNG,false,229
+Croatia,2023,Battery electric,true,7533
+Croatia,2023,Plug-in hybrid,true,4534
+Croatia,2023,LPG,false,56287
+Croatia,2023,CNG,false,217
+Croatia,2024,Battery electric,true,10518
+Croatia,2024,Plug-in hybrid,true,8146
+Croatia,2024,LPG,false,56153
+Croatia,2024,CNG,false,225
+Croatia,2025,Battery electric,true,13261
+Croatia,2025,Plug-in hybrid,true,13567
+Croatia,2025,LPG,false,57170
+Croatia,2025,CNG,false,221
+Croatia,2026,Battery electric,true,16062
+Croatia,2026,Plug-in hybrid,true,18303
+Croatia,2026,Hydrogen,false,0
+Croatia,2026,LPG,false,57918
+Croatia,2026,CNG,false,219
+Croatia,2026,LNG,false,0
+Cyprus,2012,Battery electric,true,1
+Cyprus,2013,Battery electric,true,6
+Cyprus,2014,Battery electric,true,15
+Cyprus,2014,Plug-in hybrid,true,3
+Cyprus,2015,Battery electric,true,23
+Cyprus,2015,Plug-in hybrid,true,29
+Cyprus,2016,Battery electric,true,43
+Cyprus,2016,Plug-in hybrid,true,49
+Cyprus,2016,LPG,false,87
+Cyprus,2017,Battery electric,true,90
+Cyprus,2017,Plug-in hybrid,true,104
+Cyprus,2017,LPG,false,181
+Cyprus,2018,Battery electric,true,118
+Cyprus,2018,Plug-in hybrid,true,158
+Cyprus,2018,LPG,false,205
+Cyprus,2019,Battery electric,true,171
+Cyprus,2019,Plug-in hybrid,true,242
+Cyprus,2019,LPG,false,211
+Cyprus,2020,Battery electric,true,246
+Cyprus,2020,Plug-in hybrid,true,320
+Cyprus,2020,LPG,false,213
+Cyprus,2021,Battery electric,true,345
+Cyprus,2021,Plug-in hybrid,true,468
+Cyprus,2021,LPG,false,213
+Cyprus,2022,Battery electric,true,877
+Cyprus,2022,Plug-in hybrid,true,662
+Cyprus,2022,LPG,false,215
+Cyprus,2023,Battery electric,true,1496
+Cyprus,2023,Plug-in hybrid,true,1175
+Cyprus,2023,LPG,false,215
+Cyprus,2024,Battery electric,true,2263
+Cyprus,2024,Plug-in hybrid,true,1440
+Cyprus,2024,LPG,false,212
+Cyprus,2025,Battery electric,true,5650
+Cyprus,2025,Plug-in hybrid,true,2235
+Cyprus,2025,LPG,false,209
+Cyprus,2026,Battery electric,true,6803
+Cyprus,2026,Plug-in hybrid,true,2862
+Cyprus,2026,Hydrogen,false,0
+Cyprus,2026,LPG,false,207
+Cyprus,2026,CNG,false,0
+Cyprus,2026,LNG,false,0
+Czechia,2008,Battery electric,true,50
+Czechia,2008,LPG,false,35859
+Czechia,2008,CNG,false,351
+Czechia,2009,Battery electric,true,55
+Czechia,2009,LPG,false,41553
+Czechia,2009,CNG,false,517
+Czechia,2010,Battery electric,true,60
+Czechia,2010,LPG,false,46613
+Czechia,2010,CNG,false,693
+Czechia,2011,Battery electric,true,94
+Czechia,2011,LPG,false,51795
+Czechia,2011,CNG,false,978
+Czechia,2012,Battery electric,true,176
+Czechia,2012,Plug-in hybrid,true,13
+Czechia,2012,LPG,false,58338
+Czechia,2012,CNG,false,1876
+Czechia,2013,Battery electric,true,222
+Czechia,2013,Plug-in hybrid,true,18
+Czechia,2013,LPG,false,64225
+Czechia,2013,CNG,false,2683
+Czechia,2014,Battery electric,true,510
+Czechia,2014,Plug-in hybrid,true,54
+Czechia,2014,LPG,false,69691
+Czechia,2014,CNG,false,4453
+Czechia,2015,Battery electric,true,822
+Czechia,2015,Plug-in hybrid,true,131
+Czechia,2015,LPG,false,75838
+Czechia,2015,CNG,false,7430
+Czechia,2016,Battery electric,true,1103
+Czechia,2016,Plug-in hybrid,true,260
+Czechia,2016,LPG,false,81762
+Czechia,2016,CNG,false,10748
+Czechia,2016,LNG,false,86
+Czechia,2017,Battery electric,true,1681
+Czechia,2017,Plug-in hybrid,true,432
+Czechia,2017,LPG,false,88476
+Czechia,2017,CNG,false,14431
+Czechia,2018,Battery electric,true,3620
+Czechia,2018,Plug-in hybrid,true,699
+Czechia,2018,LPG,false,94589
+Czechia,2018,CNG,false,17295
+Czechia,2019,Battery electric,true,5293
+Czechia,2019,Plug-in hybrid,true,1218
+Czechia,2019,LPG,false,99388
+Czechia,2019,CNG,false,20114
+Czechia,2020,Battery electric,true,8570
+Czechia,2020,Plug-in hybrid,true,2818
+Czechia,2020,Hydrogen,false,1
+Czechia,2020,LPG,false,103364
+Czechia,2020,CNG,false,22378
+Czechia,2021,Battery electric,true,9795
+Czechia,2021,Plug-in hybrid,true,5799
+Czechia,2021,Hydrogen,false,8
+Czechia,2021,LPG,false,108716
+Czechia,2021,CNG,false,24314
+Czechia,2022,Battery electric,true,15065
+Czechia,2022,Plug-in hybrid,true,9536
+Czechia,2022,Hydrogen,false,11
+Czechia,2022,LPG,false,115712
+Czechia,2022,CNG,false,25634
+Czechia,2023,Battery electric,true,23823
+Czechia,2023,Plug-in hybrid,true,15690
+Czechia,2023,Hydrogen,false,27
+Czechia,2023,LPG,false,121544
+Czechia,2023,CNG,false,26689
+Czechia,2024,Battery electric,true,33511
+Czechia,2024,Plug-in hybrid,true,23059
+Czechia,2024,Hydrogen,false,28
+Czechia,2024,LPG,false,127478
+Czechia,2024,CNG,false,27624
+Czechia,2025,Battery electric,true,59923
+Czechia,2025,Plug-in hybrid,true,35742
+Czechia,2025,Hydrogen,false,27
+Czechia,2025,LPG,false,130689
+Czechia,2025,CNG,false,27153
+Czechia,2026,Battery electric,true,85008
+Czechia,2026,Plug-in hybrid,true,44788
+Czechia,2026,Hydrogen,false,34
+Czechia,2026,LPG,false,130746
+Czechia,2026,CNG,false,27728
+Czechia,2026,LNG,false,0
+Denmark,2008,LPG,false,250
+Denmark,2009,Battery electric,true,31
+Denmark,2009,LPG,false,250
+Denmark,2010,Battery electric,true,51
+Denmark,2010,LPG,false,250
+Denmark,2011,Battery electric,true,466
+Denmark,2011,LPG,false,250
+Denmark,2012,Battery electric,true,937
+Denmark,2012,Plug-in hybrid,true,33
+Denmark,2012,LPG,false,250
+Denmark,2012,CNG,false,15
+Denmark,2013,Battery electric,true,1434
+Denmark,2013,Plug-in hybrid,true,44
+Denmark,2013,Hydrogen,false,14
+Denmark,2013,LPG,false,6
+Denmark,2013,CNG,false,19
+Denmark,2014,Battery electric,true,2916
+Denmark,2014,Plug-in hybrid,true,89
+Denmark,2014,Hydrogen,false,25
+Denmark,2014,LPG,false,8
+Denmark,2014,CNG,false,58
+Denmark,2015,Battery electric,true,8276
+Denmark,2015,Plug-in hybrid,true,552
+Denmark,2015,Hydrogen,false,55
+Denmark,2015,LPG,false,7
+Denmark,2015,CNG,false,58
+Denmark,2016,Battery electric,true,9182
+Denmark,2016,Plug-in hybrid,true,1095
+Denmark,2016,Hydrogen,false,74
+Denmark,2016,LPG,false,4
+Denmark,2016,CNG,false,179
+Denmark,2017,Battery electric,true,9287
+Denmark,2017,Plug-in hybrid,true,1964
+Denmark,2017,Hydrogen,false,81
+Denmark,2017,LPG,false,12
+Denmark,2017,CNG,false,256
+Denmark,2018,Battery electric,true,10706
+Denmark,2018,Plug-in hybrid,true,5371
+Denmark,2018,Hydrogen,false,84
+Denmark,2018,LPG,false,10
+Denmark,2018,CNG,false,268
+Denmark,2019,Battery electric,true,16402
+Denmark,2019,Plug-in hybrid,true,9950
+Denmark,2019,Hydrogen,false,77
+Denmark,2019,LPG,false,8
+Denmark,2019,CNG,false,279
+Denmark,2020,Battery electric,true,33211
+Denmark,2020,Plug-in hybrid,true,29463
+Denmark,2020,Hydrogen,false,113
+Denmark,2020,LPG,false,9
+Denmark,2020,CNG,false,277
+Denmark,2021,Battery electric,true,69247
+Denmark,2021,Plug-in hybrid,true,78738
+Denmark,2021,Hydrogen,false,175
+Denmark,2021,LPG,false,9
+Denmark,2021,CNG,false,277
+Denmark,2022,Battery electric,true,117124
+Denmark,2022,Plug-in hybrid,true,106218
+Denmark,2022,Hydrogen,false,149
+Denmark,2022,LPG,false,9
+Denmark,2022,CNG,false,251
+Denmark,2023,Battery electric,true,207441
+Denmark,2023,Plug-in hybrid,true,124717
+Denmark,2023,Hydrogen,false,45
+Denmark,2023,LPG,false,12
+Denmark,2023,CNG,false,205
+Denmark,2024,Battery electric,true,356452
+Denmark,2024,Plug-in hybrid,true,129979
+Denmark,2024,Hydrogen,false,19
+Denmark,2024,LPG,false,13
+Denmark,2024,CNG,false,188
+Denmark,2025,Battery electric,true,562298
+Denmark,2025,Plug-in hybrid,true,130724
+Denmark,2025,Hydrogen,false,14
+Denmark,2025,LPG,false,14
+Denmark,2025,CNG,false,167
+Denmark,2026,Battery electric,true,749562
+Denmark,2026,Plug-in hybrid,true,128924
+Denmark,2026,Hydrogen,false,13
+Denmark,2026,LPG,false,14
+Denmark,2026,CNG,false,153
+Denmark,2026,LNG,false,0
+Estonia,2009,LPG,false,2000
+Estonia,2010,LPG,false,2000
+Estonia,2011,Battery electric,true,56
+Estonia,2011,LPG,false,2500
+Estonia,2012,Battery electric,true,600
+Estonia,2012,Plug-in hybrid,true,5
+Estonia,2012,LPG,false,3000
+Estonia,2012,CNG,false,117
+Estonia,2013,Battery electric,true,715
+Estonia,2013,Plug-in hybrid,true,10
+Estonia,2013,LPG,false,3500
+Estonia,2013,CNG,false,580
+Estonia,2014,Battery electric,true,1081
+Estonia,2014,Plug-in hybrid,true,36
+Estonia,2014,LPG,false,4000
+Estonia,2014,CNG,false,1128
+Estonia,2015,Battery electric,true,1115
+Estonia,2015,Plug-in hybrid,true,48
+Estonia,2015,LPG,false,5000
+Estonia,2015,CNG,false,1203
+Estonia,2016,Battery electric,true,1159
+Estonia,2016,Plug-in hybrid,true,55
+Estonia,2016,LPG,false,5840
+Estonia,2016,CNG,false,1242
+Estonia,2017,Battery electric,true,1184
+Estonia,2017,Plug-in hybrid,true,80
+Estonia,2017,LPG,false,6000
+Estonia,2017,CNG,false,1361
+Estonia,2018,Battery electric,true,1289
+Estonia,2018,Plug-in hybrid,true,119
+Estonia,2018,LPG,false,6160
+Estonia,2018,CNG,false,1474
+Estonia,2019,Battery electric,true,1497
+Estonia,2019,Plug-in hybrid,true,147
+Estonia,2019,LPG,false,6200
+Estonia,2019,CNG,false,1652
+Estonia,2020,Battery electric,true,1802
+Estonia,2020,Plug-in hybrid,true,256
+Estonia,2020,LPG,false,6210
+Estonia,2020,CNG,false,2123
+Estonia,2021,Battery electric,true,2293
+Estonia,2021,Plug-in hybrid,true,420
+Estonia,2021,Hydrogen,false,1
+Estonia,2021,LPG,false,6213
+Estonia,2021,CNG,false,2806
+Estonia,2022,Battery electric,true,3024
+Estonia,2022,Plug-in hybrid,true,644
+Estonia,2022,Hydrogen,false,2
+Estonia,2022,LPG,false,6224
+Estonia,2022,CNG,false,3811
+Estonia,2023,Battery electric,true,4575
+Estonia,2023,Plug-in hybrid,true,1173
+Estonia,2023,Hydrogen,false,2
+Estonia,2023,LPG,false,6201
+Estonia,2023,CNG,false,6111
+Estonia,2024,Battery electric,true,5987
+Estonia,2024,Plug-in hybrid,true,2099
+Estonia,2024,Hydrogen,false,2
+Estonia,2024,LPG,false,6145
+Estonia,2024,CNG,false,6885
+Estonia,2025,Battery electric,true,10530
+Estonia,2025,Plug-in hybrid,true,8055
+Estonia,2025,Hydrogen,false,41
+Estonia,2025,LPG,false,11070
+Estonia,2025,CNG,false,4794
+Estonia,2025,LNG,false,2
+Estonia,2026,Battery electric,true,13285
+Estonia,2026,Plug-in hybrid,true,10526
+Estonia,2026,Hydrogen,false,69
+Estonia,2026,LPG,false,11418
+Estonia,2026,CNG,false,4662
+Estonia,2026,LNG,false,1
+Finland,2008,Battery electric,true,7
+Finland,2008,LPG,false,1
+Finland,2008,CNG,false,230
+Finland,2009,Battery electric,true,13
+Finland,2009,LPG,false,3
+Finland,2009,CNG,false,403
+Finland,2010,Battery electric,true,23
+Finland,2010,LPG,false,6
+Finland,2010,CNG,false,536
+Finland,2011,Battery electric,true,56
+Finland,2011,LPG,false,4
+Finland,2011,CNG,false,698
+Finland,2012,Battery electric,true,109
+Finland,2012,Plug-in hybrid,true,128
+Finland,2012,LPG,false,6
+Finland,2012,CNG,false,930
+Finland,2013,Battery electric,true,169
+Finland,2013,Plug-in hybrid,true,288
+Finland,2013,Hydrogen,false,1
+Finland,2013,LPG,false,6
+Finland,2013,CNG,false,1165
+Finland,2014,Battery electric,true,386
+Finland,2014,Plug-in hybrid,true,566
+Finland,2014,Hydrogen,false,1
+Finland,2014,LPG,false,6
+Finland,2014,CNG,false,1423
+Finland,2015,Battery electric,true,734
+Finland,2015,Plug-in hybrid,true,1017
+Finland,2015,Hydrogen,false,1
+Finland,2015,LPG,false,6
+Finland,2015,CNG,false,1706
+Finland,2016,Battery electric,true,1029
+Finland,2016,Plug-in hybrid,true,2437
+Finland,2016,Hydrogen,false,1
+Finland,2016,LPG,false,4
+Finland,2016,CNG,false,2069
+Finland,2017,Battery electric,true,1703
+Finland,2017,Plug-in hybrid,true,5719
+Finland,2017,Hydrogen,false,1
+Finland,2017,LPG,false,2
+Finland,2017,CNG,false,3520
+Finland,2017,LNG,false,8
+Finland,2018,Battery electric,true,2684
+Finland,2018,Plug-in hybrid,true,13095
+Finland,2018,Hydrogen,false,1
+Finland,2018,LPG,false,2
+Finland,2018,CNG,false,6129
+Finland,2018,LNG,false,15
+Finland,2019,Battery electric,true,5017
+Finland,2019,Plug-in hybrid,true,24703
+Finland,2019,Hydrogen,false,1
+Finland,2019,LPG,false,2
+Finland,2019,CNG,false,10125
+Finland,2020,Battery electric,true,10403
+Finland,2020,Plug-in hybrid,true,45727
+Finland,2020,Hydrogen,false,1
+Finland,2020,LPG,false,2
+Finland,2020,CNG,false,13285
+Finland,2021,Battery electric,true,24293
+Finland,2021,Plug-in hybrid,true,77158
+Finland,2021,Hydrogen,false,2
+Finland,2021,LPG,false,2
+Finland,2021,CNG,false,14459
+Finland,2022,Battery electric,true,46191
+Finland,2022,Plug-in hybrid,true,104256
+Finland,2022,Hydrogen,false,2
+Finland,2022,LPG,false,12
+Finland,2022,CNG,false,16555
+Finland,2023,Battery electric,true,86943
+Finland,2023,Plug-in hybrid,true,135399
+Finland,2023,Hydrogen,false,2
+Finland,2023,LPG,false,16
+Finland,2023,CNG,false,17559
+Finland,2024,Battery electric,true,122767
+Finland,2024,Plug-in hybrid,true,167254
+Finland,2024,Hydrogen,false,2
+Finland,2024,LPG,false,17
+Finland,2024,CNG,false,17866
+Finland,2025,Battery electric,true,171207
+Finland,2025,Plug-in hybrid,true,187909
+Finland,2025,Hydrogen,false,17
+Finland,2025,LPG,false,16
+Finland,2025,CNG,false,17586
+Finland,2026,Battery electric,true,217514
+Finland,2026,Plug-in hybrid,true,196605
+Finland,2026,Hydrogen,false,18
+Finland,2026,LPG,false,16
+Finland,2026,CNG,false,17716
+Finland,2026,LNG,false,0
+France,2008,Battery electric,true,2602
+France,2008,LPG,false,235000
+France,2009,Battery electric,true,2599
+France,2009,LPG,false,252173
+France,2010,Battery electric,true,2604
+France,2010,LPG,false,247377
+France,2011,Battery electric,true,12585
+France,2011,LPG,false,243991
+France,2012,Battery electric,true,15360
+France,2012,Plug-in hybrid,true,666
+France,2012,LPG,false,227355
+France,2013,Battery electric,true,27393
+France,2013,Plug-in hybrid,true,1466
+France,2013,LPG,false,203187
+France,2014,Battery electric,true,41352
+France,2014,Plug-in hybrid,true,2985
+France,2014,Hydrogen,false,7
+France,2014,LPG,false,188505
+France,2014,CNG,false,9258
+France,2015,Battery electric,true,60400
+France,2015,Plug-in hybrid,true,8025
+France,2015,Hydrogen,false,70
+France,2015,LPG,false,180529
+France,2015,CNG,false,9663
+France,2016,Battery electric,true,86714
+France,2016,Plug-in hybrid,true,14492
+France,2016,Hydrogen,false,203
+France,2016,LPG,false,171935
+France,2016,CNG,false,9078
+France,2017,Battery electric,true,110015
+France,2017,Plug-in hybrid,true,25295
+France,2017,Hydrogen,false,257
+France,2017,LPG,false,163891
+France,2017,CNG,false,9210
+France,2017,LNG,false,1678
+France,2018,Battery electric,true,147266
+France,2018,Plug-in hybrid,true,38734
+France,2018,Hydrogen,false,384
+France,2018,LPG,false,158653
+France,2018,CNG,false,9416
+France,2019,Battery electric,true,189984
+France,2019,Plug-in hybrid,true,57316
+France,2019,Hydrogen,false,447
+France,2019,LPG,false,157469
+France,2019,CNG,false,10144
+France,2020,Battery electric,true,302609
+France,2020,Plug-in hybrid,true,132331
+France,2020,Hydrogen,false,658
+France,2020,LPG,false,155788
+France,2020,CNG,false,11129
+France,2021,Battery electric,true,539360
+France,2021,Plug-in hybrid,true,274096
+France,2021,Hydrogen,false,669
+France,2021,LPG,false,170723
+France,2021,CNG,false,11938
+France,2022,Battery electric,true,770771
+France,2022,Plug-in hybrid,true,412693
+France,2022,Hydrogen,false,862
+France,2022,LPG,false,184911
+France,2022,CNG,false,11966
+France,2023,Battery electric,true,1018605
+France,2023,Plug-in hybrid,true,576236
+France,2023,Hydrogen,false,887
+France,2023,LPG,false,216184
+France,2023,CNG,false,12161
+France,2024,Battery electric,true,1344844
+France,2024,Plug-in hybrid,true,723449
+France,2024,Hydrogen,false,1274
+France,2024,LPG,false,287585
+France,2024,CNG,false,15156
+France,2025,Battery electric,true,1702762
+France,2025,Plug-in hybrid,true,831534
+France,2025,Hydrogen,false,1550
+France,2025,LPG,false,338592
+France,2025,CNG,false,15115
+France,2026,Battery electric,true,2062912
+France,2026,Plug-in hybrid,true,918157
+France,2026,Hydrogen,false,1550
+France,2026,LPG,false,381593
+France,2026,CNG,false,15106
+France,2026,LNG,false,0
+Germany,2008,Battery electric,true,1300
+Germany,2008,LPG,false,306402
+Germany,2008,CNG,false,60744
+Germany,2009,Battery electric,true,1588
+Germany,2009,LPG,false,369430
+Germany,2009,CNG,false,80423
+Germany,2010,Battery electric,true,2307
+Germany,2010,LPG,false,418659
+Germany,2010,CNG,false,84081
+Germany,2011,Battery electric,true,4541
+Germany,2011,Plug-in hybrid,true,112
+Germany,2011,LPG,false,456252
+Germany,2011,CNG,false,87760
+Germany,2012,Battery electric,true,7114
+Germany,2012,Plug-in hybrid,true,1332
+Germany,2012,LPG,false,494777
+Germany,2012,CNG,false,89326
+Germany,2013,Battery electric,true,12156
+Germany,2013,Plug-in hybrid,true,2932
+Germany,2013,Hydrogen,false,7
+Germany,2013,LPG,false,500867
+Germany,2013,CNG,false,92890
+Germany,2014,Battery electric,true,18948
+Germany,2014,Plug-in hybrid,true,6956
+Germany,2014,Hydrogen,false,10
+Germany,2014,LPG,false,494148
+Germany,2014,CNG,false,95042
+Germany,2015,Battery electric,true,27954
+Germany,2015,Plug-in hybrid,true,17439
+Germany,2015,Hydrogen,false,96
+Germany,2015,LPG,false,488186
+Germany,2015,CNG,false,93691
+Germany,2016,Battery electric,true,38919
+Germany,2016,Plug-in hybrid,true,32049
+Germany,2016,Hydrogen,false,145
+Germany,2016,LPG,false,461046
+Germany,2016,CNG,false,90984
+Germany,2017,Battery electric,true,65273
+Germany,2017,Plug-in hybrid,true,44425
+Germany,2017,Hydrogen,false,235
+Germany,2017,LPG,false,435032
+Germany,2017,CNG,false,89662
+Germany,2018,Battery electric,true,100130
+Germany,2018,Plug-in hybrid,true,67007
+Germany,2018,Hydrogen,false,344
+Germany,2018,LPG,false,409592
+Germany,2018,CNG,false,94599
+Germany,2019,Battery electric,true,159822
+Germany,2019,Plug-in hybrid,true,102079
+Germany,2019,Hydrogen,false,542
+Germany,2019,LPG,false,385472
+Germany,2019,CNG,false,97016
+Germany,2020,Battery electric,true,339349
+Germany,2020,Plug-in hybrid,true,279827
+Germany,2020,Hydrogen,false,741
+Germany,2020,LPG,false,372941
+Germany,2020,CNG,false,95812
+Germany,2021,Battery electric,true,659455
+Germany,2021,Plug-in hybrid,true,566182
+Germany,2021,Hydrogen,false,1243
+Germany,2021,LPG,false,358598
+Germany,2021,CNG,false,95707
+Germany,2022,Battery electric,true,1070499
+Germany,2022,Plug-in hybrid,true,865036
+Germany,2022,Hydrogen,false,2153
+Germany,2022,LPG,false,352309
+Germany,2022,CNG,false,96673
+Germany,2023,Battery electric,true,1482719
+Germany,2023,Plug-in hybrid,true,922270
+Germany,2023,Hydrogen,false,2228
+Germany,2023,LPG,false,349221
+Germany,2023,CNG,false,93495
+Germany,2024,Battery electric,true,1737672
+Germany,2024,Plug-in hybrid,true,968834
+Germany,2024,Hydrogen,false,1898
+Germany,2024,LPG,false,315057
+Germany,2024,CNG,false,83446
+Germany,2025,Battery electric,true,2144492
+Germany,2025,Plug-in hybrid,true,1130081
+Germany,2025,Hydrogen,false,1661
+Germany,2025,LPG,false,301129
+Germany,2025,CNG,false,75327
+Germany,2026,Battery electric,true,2764152
+Germany,2026,Plug-in hybrid,true,1394456
+Germany,2026,Hydrogen,false,1671
+Germany,2026,LPG,false,309329
+Germany,2026,CNG,false,73921
+Germany,2026,LNG,false,0
+Greece,2008,LPG,false,15000
+Greece,2009,LPG,false,20000
+Greece,2010,Battery electric,true,1
+Greece,2010,LPG,false,45000
+Greece,2011,Battery electric,true,1
+Greece,2011,LPG,false,150000
+Greece,2012,Battery electric,true,2
+Greece,2012,LPG,false,185000
+Greece,2012,CNG,false,6
+Greece,2013,Battery electric,true,3
+Greece,2013,LPG,false,205000
+Greece,2013,CNG,false,280
+Greece,2014,Battery electric,true,45
+Greece,2014,Plug-in hybrid,true,17
+Greece,2014,LPG,false,220000
+Greece,2014,CNG,false,280
+Greece,2015,Battery electric,true,84
+Greece,2015,Plug-in hybrid,true,40
+Greece,2015,LPG,false,263662
+Greece,2015,CNG,false,484
+Greece,2016,Battery electric,true,114
+Greece,2016,Plug-in hybrid,true,53
+Greece,2016,LPG,false,275000
+Greece,2016,CNG,false,521
+Greece,2017,Battery electric,true,148
+Greece,2017,Plug-in hybrid,true,207
+Greece,2017,LPG,false,275000
+Greece,2017,CNG,false,769
+Greece,2018,Battery electric,true,217
+Greece,2018,Plug-in hybrid,true,366
+Greece,2018,LPG,false,275000
+Greece,2018,CNG,false,1050
+Greece,2019,Battery electric,true,428
+Greece,2019,Plug-in hybrid,true,570
+Greece,2019,LPG,false,261936
+Greece,2019,CNG,false,2767
+Greece,2020,Battery electric,true,1119
+Greece,2020,Plug-in hybrid,true,2034
+Greece,2020,LPG,false,248985
+Greece,2020,CNG,false,4089
+Greece,2021,Battery electric,true,3311
+Greece,2021,Plug-in hybrid,true,6826
+Greece,2021,LPG,false,237307
+Greece,2021,CNG,false,4620
+Greece,2022,Battery electric,true,6434
+Greece,2022,Plug-in hybrid,true,12283
+Greece,2022,LPG,false,226222
+Greece,2022,CNG,false,5135
+Greece,2023,Battery electric,true,13458
+Greece,2023,Plug-in hybrid,true,20658
+Greece,2023,LPG,false,219470
+Greece,2023,CNG,false,6005
+Greece,2024,Battery electric,true,20399
+Greece,2024,Plug-in hybrid,true,27305
+Greece,2024,LPG,false,219843
+Greece,2024,CNG,false,5998
+Greece,2025,Battery electric,true,34509
+Greece,2025,Plug-in hybrid,true,38503
+Greece,2025,LPG,false,222256
+Greece,2025,CNG,false,6029
+Greece,2026,Battery electric,true,44175
+Greece,2026,Plug-in hybrid,true,46440
+Greece,2026,Hydrogen,false,0
+Greece,2026,LPG,false,224843
+Greece,2026,CNG,false,5969
+Greece,2026,LNG,false,0
+Hungary,2008,LPG,false,24000
+Hungary,2009,LPG,false,24000
+Hungary,2010,LPG,false,24000
+Hungary,2011,Battery electric,true,9
+Hungary,2011,LPG,false,24000
+Hungary,2012,Battery electric,true,90
+Hungary,2012,Plug-in hybrid,true,17
+Hungary,2012,LPG,false,24000
+Hungary,2013,Battery electric,true,110
+Hungary,2013,Plug-in hybrid,true,17
+Hungary,2013,LPG,false,24000
+Hungary,2013,CNG,false,518
+Hungary,2014,Battery electric,true,175
+Hungary,2014,Plug-in hybrid,true,40
+Hungary,2014,LPG,false,24000
+Hungary,2014,CNG,false,799
+Hungary,2015,Battery electric,true,344
+Hungary,2015,Plug-in hybrid,true,99
+Hungary,2015,LPG,false,24863
+Hungary,2015,CNG,false,2171
+Hungary,2016,Battery electric,true,804
+Hungary,2016,Plug-in hybrid,true,210
+Hungary,2016,LPG,false,28860
+Hungary,2016,CNG,false,2348
+Hungary,2017,Battery electric,true,2106
+Hungary,2017,Plug-in hybrid,true,522
+Hungary,2017,LPG,false,27628
+Hungary,2017,CNG,false,2667
+Hungary,2018,Battery electric,true,4161
+Hungary,2018,Plug-in hybrid,true,1268
+Hungary,2018,LPG,false,28523
+Hungary,2018,CNG,false,2862
+Hungary,2019,Battery electric,true,6950
+Hungary,2019,Plug-in hybrid,true,2122
+Hungary,2019,LPG,false,26270
+Hungary,2019,CNG,false,2892
+Hungary,2020,Battery electric,true,11898
+Hungary,2020,Plug-in hybrid,true,5856
+Hungary,2020,LPG,false,25137
+Hungary,2020,CNG,false,2905
+Hungary,2021,Battery electric,true,20278
+Hungary,2021,Plug-in hybrid,true,8023
+Hungary,2021,Hydrogen,false,2
+Hungary,2021,LPG,false,24141
+Hungary,2021,CNG,false,2907
+Hungary,2022,Battery electric,true,31845
+Hungary,2022,Plug-in hybrid,true,9970
+Hungary,2022,Hydrogen,false,5
+Hungary,2022,LPG,false,23205
+Hungary,2022,CNG,false,2909
+Hungary,2023,Battery electric,true,44153
+Hungary,2023,Plug-in hybrid,true,11705
+Hungary,2023,Hydrogen,false,5
+Hungary,2023,LPG,false,22507
+Hungary,2023,CNG,false,3293
+Hungary,2024,Battery electric,true,70160
+Hungary,2024,Plug-in hybrid,true,12642
+Hungary,2024,Hydrogen,false,8
+Hungary,2024,LPG,false,26631
+Hungary,2024,CNG,false,3233
+Hungary,2025,Battery electric,true,101167
+Hungary,2025,Plug-in hybrid,true,13067
+Hungary,2025,Hydrogen,false,11
+Hungary,2025,LPG,false,27762
+Hungary,2025,CNG,false,3173
+Hungary,2026,Battery electric,true,113437
+Hungary,2026,Plug-in hybrid,true,23370
+Hungary,2026,Hydrogen,false,11
+Hungary,2026,LPG,false,28359
+Hungary,2026,CNG,false,3141
+Hungary,2026,LNG,false,0
+Ireland,2010,Battery electric,true,18
+Ireland,2011,Battery electric,true,64
+Ireland,2012,Battery electric,true,193
+Ireland,2012,CNG,false,3
+Ireland,2013,Battery electric,true,343
+Ireland,2013,Plug-in hybrid,true,1
+Ireland,2013,LPG,false,2
+Ireland,2013,CNG,false,3
+Ireland,2014,Battery electric,true,627
+Ireland,2014,Plug-in hybrid,true,36
+Ireland,2014,LPG,false,4
+Ireland,2014,CNG,false,10
+Ireland,2015,Battery electric,true,1208
+Ireland,2015,Plug-in hybrid,true,135
+Ireland,2015,LPG,false,4
+Ireland,2016,Battery electric,true,1792
+Ireland,2016,Plug-in hybrid,true,416
+Ireland,2016,CNG,false,4
+Ireland,2017,Battery electric,true,2922
+Ireland,2017,Plug-in hybrid,true,739
+Ireland,2018,Battery electric,true,4775
+Ireland,2018,Plug-in hybrid,true,1631
+Ireland,2019,Battery electric,true,9043
+Ireland,2019,Plug-in hybrid,true,2947
+Ireland,2020,Battery electric,true,13610
+Ireland,2020,Plug-in hybrid,true,5822
+Ireland,2021,Battery electric,true,22988
+Ireland,2021,Plug-in hybrid,true,17742
+Ireland,2022,Battery electric,true,39197
+Ireland,2022,Plug-in hybrid,true,25523
+Ireland,2022,LPG,false,537
+Ireland,2022,CNG,false,194
+Ireland,2023,Battery electric,true,62605
+Ireland,2023,Plug-in hybrid,true,35990
+Ireland,2023,LPG,false,523
+Ireland,2023,CNG,false,182
+Ireland,2024,Battery electric,true,77956
+Ireland,2024,Plug-in hybrid,true,42376
+Ireland,2024,LPG,false,516
+Ireland,2024,CNG,false,183
+Ireland,2025,Battery electric,true,102425
+Ireland,2025,Plug-in hybrid,true,61546
+Ireland,2025,LPG,false,510
+Ireland,2025,CNG,false,181
+Ireland,2026,Battery electric,true,148529
+Ireland,2026,Plug-in hybrid,true,89279
+Ireland,2026,Hydrogen,false,0
+Ireland,2026,LPG,false,512
+Ireland,2026,CNG,false,177
+Ireland,2026,LNG,false,0
+Italy,2008,LPG,false,1250000
+Italy,2008,CNG,false,550000
+Italy,2009,LPG,false,1474000
+Italy,2009,CNG,false,668000
+Italy,2010,LPG,false,1753000
+Italy,2010,CNG,false,722200
+Italy,2011,Battery electric,true,117
+Italy,2011,LPG,false,1776000
+Italy,2011,CNG,false,742000
+Italy,2012,Battery electric,true,623
+Italy,2012,Plug-in hybrid,true,145
+Italy,2012,LPG,false,1867000
+Italy,2012,CNG,false,803023
+Italy,2013,Battery electric,true,1531
+Italy,2013,Plug-in hybrid,true,363
+Italy,2013,LPG,false,1943722
+Italy,2013,CNG,false,860000
+Italy,2014,Battery electric,true,3430
+Italy,2014,Plug-in hybrid,true,832
+Italy,2014,Hydrogen,false,10
+Italy,2014,LPG,false,2042000
+Italy,2014,CNG,false,923668
+Italy,2015,Battery electric,true,5569
+Italy,2015,Plug-in hybrid,true,1550
+Italy,2015,Hydrogen,false,11
+Italy,2015,LPG,false,2137078
+Italy,2015,CNG,false,976190
+Italy,2016,Battery electric,true,7508
+Italy,2016,Plug-in hybrid,true,3149
+Italy,2016,Hydrogen,false,11
+Italy,2016,LPG,false,2263737
+Italy,2016,CNG,false,1008246
+Italy,2017,Battery electric,true,9629
+Italy,2017,Plug-in hybrid,true,5786
+Italy,2017,Hydrogen,false,11
+Italy,2017,LPG,false,2352312
+Italy,2017,CNG,false,1022576
+Italy,2018,Battery electric,true,15071
+Italy,2018,Plug-in hybrid,true,10820
+Italy,2018,Hydrogen,false,11
+Italy,2018,LPG,false,2455584
+Italy,2018,CNG,false,1043150
+Italy,2019,Battery electric,true,27971
+Italy,2019,Plug-in hybrid,true,16854
+Italy,2019,Hydrogen,false,28
+Italy,2019,LPG,false,2554126
+Italy,2019,CNG,false,1066281
+Italy,2020,Battery electric,true,59394
+Italy,2020,Plug-in hybrid,true,44310
+Italy,2020,Hydrogen,false,35
+Italy,2020,LPG,false,2524601
+Italy,2020,CNG,false,1083929
+Italy,2021,Battery electric,true,127475
+Italy,2021,Plug-in hybrid,true,115078
+Italy,2021,Hydrogen,false,45
+Italy,2021,LPG,false,2568624
+Italy,2021,CNG,false,1074031
+Italy,2022,Battery electric,true,171108
+Italy,2022,Plug-in hybrid,true,184142
+Italy,2022,Hydrogen,false,56
+Italy,2022,LPG,false,2597522
+Italy,2022,CNG,false,1079747
+Italy,2023,Battery electric,true,239093
+Italy,2023,Plug-in hybrid,true,253848
+Italy,2023,Hydrogen,false,58
+Italy,2023,LPG,false,2669950
+Italy,2023,CNG,false,1102311
+Italy,2024,Battery electric,true,300620
+Italy,2024,Plug-in hybrid,true,288182
+Italy,2024,Hydrogen,false,58
+Italy,2024,LPG,false,2766474
+Italy,2024,CNG,false,1002348
+Italy,2025,Battery electric,true,404515
+Italy,2025,Plug-in hybrid,true,386679
+Italy,2025,Hydrogen,false,59
+Italy,2025,LPG,false,2862160
+Italy,2025,CNG,false,992816
+Italy,2026,Battery electric,true,491485
+Italy,2026,Plug-in hybrid,true,510438
+Italy,2026,Hydrogen,false,59
+Italy,2026,LPG,false,2926618
+Italy,2026,CNG,false,991824
+Italy,2026,LNG,false,0
+Latvia,2008,LPG,false,19000
+Latvia,2008,CNG,false,50
+Latvia,2009,LPG,false,19000
+Latvia,2009,CNG,false,50
+Latvia,2010,LPG,false,21000
+Latvia,2010,CNG,false,50
+Latvia,2011,Battery electric,true,2
+Latvia,2011,LPG,false,29378
+Latvia,2012,Battery electric,true,12
+Latvia,2012,LPG,false,40223
+Latvia,2012,CNG,false,18
+Latvia,2013,Battery electric,true,17
+Latvia,2013,Plug-in hybrid,true,6
+Latvia,2013,LPG,false,48368
+Latvia,2013,CNG,false,29
+Latvia,2014,Battery electric,true,194
+Latvia,2014,Plug-in hybrid,true,9
+Latvia,2014,LPG,false,56368
+Latvia,2014,CNG,false,30
+Latvia,2015,Battery electric,true,218
+Latvia,2015,Plug-in hybrid,true,23
+Latvia,2015,LPG,false,54143
+Latvia,2015,CNG,false,29
+Latvia,2016,Battery electric,true,252
+Latvia,2016,Plug-in hybrid,true,26
+Latvia,2016,LPG,false,53625
+Latvia,2016,CNG,false,83
+Latvia,2017,Battery electric,true,324
+Latvia,2017,Plug-in hybrid,true,49
+Latvia,2017,LPG,false,53233
+Latvia,2017,CNG,false,152
+Latvia,2018,Battery electric,true,454
+Latvia,2018,Plug-in hybrid,true,89
+Latvia,2018,LPG,false,51714
+Latvia,2018,CNG,false,159
+Latvia,2019,Battery electric,true,672
+Latvia,2019,Plug-in hybrid,true,124
+Latvia,2019,LPG,false,50263
+Latvia,2019,CNG,false,176
+Latvia,2020,Battery electric,true,1240
+Latvia,2020,Plug-in hybrid,true,196
+Latvia,2020,LPG,false,48842
+Latvia,2020,CNG,false,212
+Latvia,2021,Battery electric,true,2174
+Latvia,2021,Plug-in hybrid,true,339
+Latvia,2021,LPG,false,48940
+Latvia,2021,CNG,false,231
+Latvia,2022,Battery electric,true,3941
+Latvia,2022,Plug-in hybrid,true,569
+Latvia,2022,LPG,false,49038
+Latvia,2022,CNG,false,250
+Latvia,2023,Battery electric,true,6520
+Latvia,2023,Plug-in hybrid,true,857
+Latvia,2023,LPG,false,49133
+Latvia,2023,CNG,false,269
+Latvia,2024,Battery electric,true,9684
+Latvia,2024,Plug-in hybrid,true,1391
+Latvia,2024,LPG,false,45353
+Latvia,2024,CNG,false,854
+Latvia,2025,Battery electric,true,11435
+Latvia,2025,Plug-in hybrid,true,4050
+Latvia,2025,LPG,false,44137
+Latvia,2025,CNG,false,860
+Latvia,2026,Battery electric,true,13375
+Latvia,2026,Plug-in hybrid,true,6362
+Latvia,2026,Hydrogen,false,0
+Latvia,2026,LPG,false,44138
+Latvia,2026,CNG,false,855
+Latvia,2026,LNG,false,0
+Lithuania,2008,LPG,false,212000
+Lithuania,2008,CNG,false,40
+Lithuania,2009,LPG,false,200000
+Lithuania,2010,LPG,false,190000
+Lithuania,2010,CNG,false,10
+Lithuania,2011,LPG,false,180000
+Lithuania,2012,LPG,false,170000
+Lithuania,2012,CNG,false,75
+Lithuania,2013,Battery electric,true,2
+Lithuania,2013,Plug-in hybrid,true,4
+Lithuania,2013,LPG,false,160000
+Lithuania,2013,CNG,false,80
+Lithuania,2014,Battery electric,true,70
+Lithuania,2014,Plug-in hybrid,true,14
+Lithuania,2014,LPG,false,150000
+Lithuania,2014,CNG,false,28
+Lithuania,2015,Battery electric,true,174
+Lithuania,2015,Plug-in hybrid,true,28
+Lithuania,2015,LPG,false,140000
+Lithuania,2015,CNG,false,38
+Lithuania,2016,Battery electric,true,365
+Lithuania,2016,Plug-in hybrid,true,44
+Lithuania,2016,LPG,false,118347
+Lithuania,2016,CNG,false,51
+Lithuania,2017,Battery electric,true,627
+Lithuania,2017,Plug-in hybrid,true,241
+Lithuania,2017,LPG,false,111908
+Lithuania,2017,CNG,false,77
+Lithuania,2018,Battery electric,true,979
+Lithuania,2018,Plug-in hybrid,true,671
+Lithuania,2018,LPG,false,108865
+Lithuania,2018,CNG,false,103
+Lithuania,2019,Battery electric,true,1416
+Lithuania,2019,Plug-in hybrid,true,1172
+Lithuania,2019,LPG,false,102944
+Lithuania,2019,CNG,false,103
+Lithuania,2020,Battery electric,true,2527
+Lithuania,2020,Plug-in hybrid,true,1954
+Lithuania,2020,LPG,false,97797
+Lithuania,2020,CNG,false,184
+Lithuania,2021,Battery electric,true,5035
+Lithuania,2021,Plug-in hybrid,true,3210
+Lithuania,2021,LPG,false,92907
+Lithuania,2021,CNG,false,260
+Lithuania,2022,Battery electric,true,7520
+Lithuania,2022,Plug-in hybrid,true,4949
+Lithuania,2022,Hydrogen,false,1
+Lithuania,2022,LPG,false,103594
+Lithuania,2022,CNG,false,875
+Lithuania,2022,LNG,false,59
+Lithuania,2023,Battery electric,true,11837
+Lithuania,2023,Plug-in hybrid,true,7535
+Lithuania,2023,Hydrogen,false,1
+Lithuania,2023,LPG,false,99553
+Lithuania,2023,CNG,false,801
+Lithuania,2023,LNG,false,46
+Lithuania,2024,Battery electric,true,16513
+Lithuania,2024,Plug-in hybrid,true,12299
+Lithuania,2024,Hydrogen,false,1
+Lithuania,2024,LPG,false,98417
+Lithuania,2024,CNG,false,1143
+Lithuania,2024,LNG,false,46
+Lithuania,2025,Battery electric,true,20737
+Lithuania,2025,Plug-in hybrid,true,17318
+Lithuania,2025,Hydrogen,false,1
+Lithuania,2025,LPG,false,96806
+Lithuania,2025,CNG,false,1511
+Lithuania,2025,LNG,false,45
+Lithuania,2026,Battery electric,true,32409
+Lithuania,2026,Plug-in hybrid,true,30669
+Lithuania,2026,Hydrogen,false,1
+Lithuania,2026,LPG,false,96705
+Lithuania,2026,CNG,false,1703
+Lithuania,2026,LNG,false,44
+Luxembourg,2011,Battery electric,true,31
+Luxembourg,2012,Battery electric,true,100
+Luxembourg,2012,Plug-in hybrid,true,30
+Luxembourg,2013,Battery electric,true,333
+Luxembourg,2013,Plug-in hybrid,true,60
+Luxembourg,2013,LPG,false,205
+Luxembourg,2013,CNG,false,109
+Luxembourg,2014,Battery electric,true,609
+Luxembourg,2014,Plug-in hybrid,true,166
+Luxembourg,2014,LPG,false,222
+Luxembourg,2014,CNG,false,135
+Luxembourg,2015,Battery electric,true,689
+Luxembourg,2015,Plug-in hybrid,true,279
+Luxembourg,2015,LPG,false,224
+Luxembourg,2015,CNG,false,144
+Luxembourg,2016,Battery electric,true,809
+Luxembourg,2016,Plug-in hybrid,true,449
+Luxembourg,2016,LPG,false,348
+Luxembourg,2016,CNG,false,250
+Luxembourg,2017,Battery electric,true,1132
+Luxembourg,2017,Plug-in hybrid,true,1023
+Luxembourg,2017,LPG,false,365
+Luxembourg,2017,CNG,false,270
+Luxembourg,2018,Battery electric,true,1550
+Luxembourg,2018,Plug-in hybrid,true,1682
+Luxembourg,2018,Hydrogen,false,2
+Luxembourg,2018,LPG,false,356
+Luxembourg,2018,CNG,false,251
+Luxembourg,2019,Battery electric,true,2453
+Luxembourg,2019,Plug-in hybrid,true,2369
+Luxembourg,2019,Hydrogen,false,2
+Luxembourg,2019,LPG,false,346
+Luxembourg,2019,CNG,false,219
+Luxembourg,2020,Battery electric,true,4751
+Luxembourg,2020,Plug-in hybrid,true,4528
+Luxembourg,2020,Hydrogen,false,2
+Luxembourg,2020,LPG,false,342
+Luxembourg,2020,CNG,false,210
+Luxembourg,2021,Battery electric,true,8957
+Luxembourg,2021,Plug-in hybrid,true,7838
+Luxembourg,2021,Hydrogen,false,3
+Luxembourg,2021,LPG,false,361
+Luxembourg,2021,CNG,false,189
+Luxembourg,2022,Battery electric,true,14609
+Luxembourg,2022,Plug-in hybrid,true,10677
+Luxembourg,2022,Hydrogen,false,5
+Luxembourg,2022,LPG,false,370
+Luxembourg,2022,CNG,false,189
+Luxembourg,2023,Battery electric,true,24119
+Luxembourg,2023,Plug-in hybrid,true,14147
+Luxembourg,2023,Hydrogen,false,5
+Luxembourg,2023,LPG,false,376
+Luxembourg,2023,CNG,false,189
+Luxembourg,2024,Battery electric,true,33144
+Luxembourg,2024,Plug-in hybrid,true,17152
+Luxembourg,2024,Hydrogen,false,5
+Luxembourg,2024,LPG,false,373
+Luxembourg,2024,CNG,false,186
+Luxembourg,2025,Battery electric,true,40573
+Luxembourg,2025,Plug-in hybrid,true,18352
+Luxembourg,2025,Hydrogen,false,5
+Luxembourg,2025,LPG,false,387
+Luxembourg,2025,CNG,false,183
+Luxembourg,2026,Battery electric,true,48710
+Luxembourg,2026,Plug-in hybrid,true,20809
+Luxembourg,2026,Hydrogen,false,5
+Luxembourg,2026,LPG,false,383
+Luxembourg,2026,CNG,false,181
+Luxembourg,2026,LNG,false,0
+Malta,2012,Battery electric,true,38
+Malta,2013,Battery electric,true,66
+Malta,2013,LPG,false,1
+Malta,2013,CNG,false,2
+Malta,2014,Battery electric,true,101
+Malta,2014,Plug-in hybrid,true,4
+Malta,2014,LPG,false,2
+Malta,2015,Battery electric,true,156
+Malta,2015,Plug-in hybrid,true,7
+Malta,2015,LPG,false,2
+Malta,2015,CNG,false,1
+Malta,2016,Battery electric,true,162
+Malta,2016,Plug-in hybrid,true,7
+Malta,2016,LPG,false,45
+Malta,2016,CNG,false,2
+Malta,2017,Battery electric,true,219
+Malta,2017,Plug-in hybrid,true,12
+Malta,2017,LPG,false,64
+Malta,2018,Battery electric,true,642
+Malta,2018,Plug-in hybrid,true,14
+Malta,2018,LPG,false,85
+Malta,2019,Battery electric,true,1108
+Malta,2019,Plug-in hybrid,true,195
+Malta,2019,LPG,false,104
+Malta,2020,Battery electric,true,1423
+Malta,2020,Plug-in hybrid,true,637
+Malta,2020,LPG,false,124
+Malta,2021,Battery electric,true,1919
+Malta,2021,Plug-in hybrid,true,714
+Malta,2021,LPG,false,124
+Malta,2022,Battery electric,true,2964
+Malta,2022,Plug-in hybrid,true,2719
+Malta,2022,LPG,false,1885
+Malta,2023,Battery electric,true,4605
+Malta,2023,Plug-in hybrid,true,3709
+Malta,2023,LPG,false,1942
+Malta,2024,Battery electric,true,7697
+Malta,2024,Plug-in hybrid,true,4678
+Malta,2024,LPG,false,2019
+Malta,2025,Battery electric,true,10378
+Malta,2025,Plug-in hybrid,true,5078
+Malta,2025,LPG,false,2013
+Malta,2026,Battery electric,true,13138
+Malta,2026,Plug-in hybrid,true,5703
+Malta,2026,Hydrogen,false,0
+Malta,2026,LPG,false,1991
+Malta,2026,CNG,false,0
+Malta,2026,LNG,false,0
+Netherlands,2008,LPG,false,224066
+Netherlands,2009,LPG,false,229554
+Netherlands,2010,LPG,false,222137
+Netherlands,2011,LPG,false,211445
+Netherlands,2012,Battery electric,true,2100
+Netherlands,2012,LPG,false,203851
+Netherlands,2012,CNG,false,5650
+Netherlands,2013,Battery electric,true,4830
+Netherlands,2013,Plug-in hybrid,true,24512
+Netherlands,2013,LPG,false,202322
+Netherlands,2013,CNG,false,8671
+Netherlands,2014,Battery electric,true,8083
+Netherlands,2014,Plug-in hybrid,true,36937
+Netherlands,2014,LPG,false,186366
+Netherlands,2014,CNG,false,12249
+Netherlands,2015,Battery electric,true,11422
+Netherlands,2015,Plug-in hybrid,true,78163
+Netherlands,2015,LPG,false,168234
+Netherlands,2015,CNG,false,13040
+Netherlands,2016,Battery electric,true,15255
+Netherlands,2016,Plug-in hybrid,true,96157
+Netherlands,2016,Hydrogen,false,38
+Netherlands,2016,LPG,false,143542
+Netherlands,2016,CNG,false,4738
+Netherlands,2017,Battery electric,true,23998
+Netherlands,2017,Plug-in hybrid,true,97048
+Netherlands,2017,Hydrogen,false,45
+Netherlands,2017,LPG,false,149295
+Netherlands,2017,CNG,false,5829
+Netherlands,2018,Battery electric,true,47706
+Netherlands,2018,Plug-in hybrid,true,94676
+Netherlands,2018,Hydrogen,false,60
+Netherlands,2018,LPG,false,137068
+Netherlands,2018,CNG,false,14333
+Netherlands,2018,LNG,false,8
+Netherlands,2019,Battery electric,true,110587
+Netherlands,2019,Plug-in hybrid,true,91895
+Netherlands,2019,Hydrogen,false,217
+Netherlands,2019,LPG,false,153170
+Netherlands,2019,CNG,false,14514
+Netherlands,2019,LNG,false,19
+Netherlands,2020,Battery electric,true,179746
+Netherlands,2020,Plug-in hybrid,true,98438
+Netherlands,2020,Hydrogen,false,381
+Netherlands,2020,LPG,false,147154
+Netherlands,2020,CNG,false,14287
+Netherlands,2020,LNG,false,16
+Netherlands,2021,Battery electric,true,254068
+Netherlands,2021,Plug-in hybrid,true,138228
+Netherlands,2021,Hydrogen,false,503
+Netherlands,2021,LPG,false,129683
+Netherlands,2021,CNG,false,12602
+Netherlands,2021,LNG,false,12
+Netherlands,2022,Battery electric,true,343759
+Netherlands,2022,Plug-in hybrid,true,187079
+Netherlands,2022,Hydrogen,false,612
+Netherlands,2022,LPG,false,127695
+Netherlands,2022,CNG,false,11501
+Netherlands,2022,LNG,false,9
+Netherlands,2023,Battery electric,true,468173
+Netherlands,2023,Plug-in hybrid,true,262496
+Netherlands,2023,Hydrogen,false,638
+Netherlands,2023,LPG,false,124665
+Netherlands,2023,CNG,false,5506
+Netherlands,2023,LNG,false,9
+Netherlands,2024,Battery electric,true,592640
+Netherlands,2024,Plug-in hybrid,true,373146
+Netherlands,2024,Hydrogen,false,672
+Netherlands,2024,LPG,false,119778
+Netherlands,2024,CNG,false,5063
+Netherlands,2024,LNG,false,9
+Netherlands,2025,Battery electric,true,730016
+Netherlands,2025,Plug-in hybrid,true,519921
+Netherlands,2025,Hydrogen,false,687
+Netherlands,2025,LPG,false,117659
+Netherlands,2025,CNG,false,5031
+Netherlands,2025,LNG,false,8
+Netherlands,2026,Battery electric,true,857886
+Netherlands,2026,Plug-in hybrid,true,636410
+Netherlands,2026,Hydrogen,false,831
+Netherlands,2026,LPG,false,117473
+Netherlands,2026,CNG,false,4981
+Netherlands,2026,LNG,false,8
+Norway,2008,Battery electric,true,1243
+Norway,2008,LPG,false,2500
+Norway,2009,Battery electric,true,1388
+Norway,2009,LPG,false,2600
+Norway,2010,Battery electric,true,1782
+Norway,2010,LPG,false,2650
+Norway,2011,Battery electric,true,3982
+Norway,2011,Plug-in hybrid,true,1
+Norway,2011,LPG,false,2750
+Norway,2012,Battery electric,true,6543
+Norway,2012,Plug-in hybrid,true,341
+Norway,2012,LPG,false,2750
+Norway,2012,CNG,false,353
+Norway,2013,Battery electric,true,18380
+Norway,2013,Plug-in hybrid,true,453
+Norway,2013,Hydrogen,false,4
+Norway,2013,LPG,false,380
+Norway,2013,CNG,false,124
+Norway,2014,Battery electric,true,43429
+Norway,2014,Plug-in hybrid,true,2150
+Norway,2014,Hydrogen,false,4
+Norway,2014,LPG,false,428
+Norway,2014,CNG,false,130
+Norway,2015,Battery electric,true,75146
+Norway,2015,Plug-in hybrid,true,10164
+Norway,2015,Hydrogen,false,21
+Norway,2015,LPG,false,420
+Norway,2015,CNG,false,158
+Norway,2016,Battery electric,true,101100
+Norway,2016,Plug-in hybrid,true,34431
+Norway,2016,Hydrogen,false,41
+Norway,2016,LPG,false,400
+Norway,2016,CNG,false,510
+Norway,2017,Battery electric,true,142461
+Norway,2017,Plug-in hybrid,true,67326
+Norway,2017,Hydrogen,false,99
+Norway,2017,CNG,false,606
+Norway,2018,Battery electric,true,200662
+Norway,2018,Plug-in hybrid,true,96163
+Norway,2018,Hydrogen,false,141
+Norway,2018,CNG,false,683
+Norway,2019,Battery electric,true,268025
+Norway,2019,Plug-in hybrid,true,116081
+Norway,2019,Hydrogen,false,147
+Norway,2019,CNG,false,717
+Norway,2020,Battery electric,true,349754
+Norway,2020,Plug-in hybrid,true,146205
+Norway,2020,Hydrogen,false,154
+Norway,2020,CNG,false,715
+Norway,2021,Battery electric,true,475867
+Norway,2021,Plug-in hybrid,true,184824
+Norway,2021,Hydrogen,false,196
+Norway,2021,CNG,false,692
+Norway,2022,Battery electric,true,620826
+Norway,2022,Plug-in hybrid,true,199375
+Norway,2022,Hydrogen,false,217
+Norway,2022,CNG,false,652
+Norway,2023,Battery electric,true,718792
+Norway,2023,Plug-in hybrid,true,207674
+Norway,2023,Hydrogen,false,143
+Norway,2023,CNG,false,601
+Norway,2024,Battery electric,true,825736
+Norway,2024,Plug-in hybrid,true,208909
+Norway,2024,Hydrogen,false,154
+Norway,2024,CNG,false,553
+Norway,2025,Battery electric,true,994690
+Norway,2025,Plug-in hybrid,true,209232
+Norway,2025,Hydrogen,false,154
+Norway,2025,CNG,false,541
+Norway,2026,Battery electric,true,1121360
+Norway,2026,Plug-in hybrid,true,210284
+Norway,2026,Hydrogen,false,154
+Norway,2026,LPG,false,0
+Norway,2026,CNG,false,533
+Norway,2026,LNG,false,0
+Poland,2008,LPG,false,2170000
+Poland,2009,LPG,false,2326000
+Poland,2010,LPG,false,2478000
+Poland,2011,Battery electric,true,35
+Poland,2011,LPG,false,2615000
+Poland,2012,Battery electric,true,54
+Poland,2012,Plug-in hybrid,true,12
+Poland,2012,LPG,false,2757000
+Poland,2012,CNG,false,3000
+Poland,2013,Battery electric,true,81
+Poland,2013,Plug-in hybrid,true,22
+Poland,2013,LPG,false,3005809
+Poland,2013,CNG,false,5219
+Poland,2014,Battery electric,true,153
+Poland,2014,Plug-in hybrid,true,104
+Poland,2014,LPG,false,3077863
+Poland,2014,CNG,false,5309
+Poland,2015,Battery electric,true,237
+Poland,2015,Plug-in hybrid,true,270
+Poland,2015,LPG,false,3149453
+Poland,2015,CNG,false,7417
+Poland,2015,LNG,false,1
+Poland,2016,Battery electric,true,375
+Poland,2016,Plug-in hybrid,true,425
+Poland,2016,LPG,false,3253700
+Poland,2016,CNG,false,7814
+Poland,2016,LNG,false,1
+Poland,2017,Battery electric,true,930
+Poland,2017,Plug-in hybrid,true,816
+Poland,2017,LPG,false,3201967
+Poland,2017,CNG,false,7512
+Poland,2017,LNG,false,17
+Poland,2018,Battery electric,true,3139
+Poland,2018,Plug-in hybrid,true,1592
+Poland,2018,LPG,false,3449718
+Poland,2018,CNG,false,7744
+Poland,2019,Battery electric,true,5340
+Poland,2019,Plug-in hybrid,true,2381
+Poland,2019,LPG,false,3493622
+Poland,2019,CNG,false,7865
+Poland,2020,Battery electric,true,9989
+Poland,2020,Plug-in hybrid,true,5919
+Poland,2020,LPG,false,3551888
+Poland,2020,CNG,false,7128
+Poland,2021,Battery electric,true,18446
+Poland,2021,Plug-in hybrid,true,15634
+Poland,2021,Hydrogen,false,74
+Poland,2021,LPG,false,3577693
+Poland,2021,CNG,false,6826
+Poland,2022,Battery electric,true,32756
+Poland,2022,Plug-in hybrid,true,26416
+Poland,2022,Hydrogen,false,115
+Poland,2022,LPG,false,3606785
+Poland,2022,CNG,false,6604
+Poland,2023,Battery electric,true,55720
+Poland,2023,Plug-in hybrid,true,40156
+Poland,2023,Hydrogen,false,165
+Poland,2023,LPG,false,3662866
+Poland,2023,CNG,false,6622
+Poland,2024,Battery electric,true,80538
+Poland,2024,Plug-in hybrid,true,68867
+Poland,2024,Hydrogen,false,313
+Poland,2024,LPG,false,3630418
+Poland,2024,CNG,false,6439
+Poland,2025,Battery electric,true,131816
+Poland,2025,Plug-in hybrid,true,116648
+Poland,2025,Hydrogen,false,553
+Poland,2025,LPG,false,2469543
+Poland,2025,CNG,false,3977
+Poland,2026,Battery electric,true,166795
+Poland,2026,Plug-in hybrid,true,169407
+Poland,2026,Hydrogen,false,626
+Poland,2026,LPG,false,2473750
+Poland,2026,CNG,false,3913
+Poland,2026,LNG,false,0
+Portugal,2008,Battery electric,true,28
+Portugal,2008,LPG,false,32000
+Portugal,2009,Battery electric,true,29
+Portugal,2009,LPG,false,35000
+Portugal,2010,Battery electric,true,65
+Portugal,2010,Plug-in hybrid,true,36
+Portugal,2010,LPG,false,38000
+Portugal,2011,Battery electric,true,253
+Portugal,2011,Plug-in hybrid,true,39
+Portugal,2011,LPG,false,37000
+Portugal,2012,Battery electric,true,365
+Portugal,2012,Plug-in hybrid,true,69
+Portugal,2012,LPG,false,37000
+Portugal,2013,Battery electric,true,494
+Portugal,2013,Plug-in hybrid,true,99
+Portugal,2013,LPG,false,41059
+Portugal,2013,CNG,false,16
+Portugal,2014,Battery electric,true,754
+Portugal,2014,Plug-in hybrid,true,215
+Portugal,2014,LPG,false,47667
+Portugal,2014,CNG,false,6
+Portugal,2015,Battery electric,true,1538
+Portugal,2015,Plug-in hybrid,true,687
+Portugal,2015,LPG,false,48710
+Portugal,2015,CNG,false,23
+Portugal,2016,Battery electric,true,2578
+Portugal,2016,Plug-in hybrid,true,1781
+Portugal,2016,LPG,false,49910
+Portugal,2016,CNG,false,51
+Portugal,2017,Battery electric,true,7809
+Portugal,2017,Plug-in hybrid,true,4337
+Portugal,2017,LPG,false,52926
+Portugal,2017,CNG,false,62
+Portugal,2018,Battery electric,true,17953
+Portugal,2018,Plug-in hybrid,true,9675
+Portugal,2018,LPG,false,56833
+Portugal,2018,CNG,false,101
+Portugal,2019,Battery electric,true,30590
+Portugal,2019,Plug-in hybrid,true,17368
+Portugal,2019,LPG,false,57406
+Portugal,2019,CNG,false,181
+Portugal,2020,Battery electric,true,35813
+Portugal,2020,Plug-in hybrid,true,31007
+Portugal,2020,LPG,false,56267
+Portugal,2020,CNG,false,220
+Portugal,2021,Battery electric,true,52426
+Portugal,2021,Plug-in hybrid,true,48011
+Portugal,2021,Hydrogen,false,3
+Portugal,2021,LPG,false,54623
+Portugal,2021,CNG,false,282
+Portugal,2022,Battery electric,true,71607
+Portugal,2022,Plug-in hybrid,true,65832
+Portugal,2022,Hydrogen,false,3
+Portugal,2022,LPG,false,56216
+Portugal,2022,CNG,false,298
+Portugal,2023,Battery electric,true,112158
+Portugal,2023,Plug-in hybrid,true,97465
+Portugal,2023,Hydrogen,false,4
+Portugal,2023,LPG,false,64273
+Portugal,2023,CNG,false,303
+Portugal,2024,Battery electric,true,174880
+Portugal,2024,Plug-in hybrid,true,131453
+Portugal,2024,Hydrogen,false,4
+Portugal,2024,LPG,false,75805
+Portugal,2024,CNG,false,300
+Portugal,2025,Battery electric,true,256178
+Portugal,2025,Plug-in hybrid,true,167509
+Portugal,2025,Hydrogen,false,7
+Portugal,2025,LPG,false,89826
+Portugal,2025,CNG,false,298
+Portugal,2026,Battery electric,true,317228
+Portugal,2026,Plug-in hybrid,true,197432
+Portugal,2026,Hydrogen,false,7
+Portugal,2026,LPG,false,100910
+Portugal,2026,CNG,false,295
+Portugal,2026,LNG,false,0
+Romania,2008,LPG,false,170000
+Romania,2009,LPG,false,185000
+Romania,2010,LPG,false,190000
+Romania,2011,Battery electric,true,5
+Romania,2011,LPG,false,190000
+Romania,2012,Battery electric,true,5
+Romania,2012,Plug-in hybrid,true,5
+Romania,2012,LPG,false,190000
+Romania,2013,Battery electric,true,42
+Romania,2013,Plug-in hybrid,true,6
+Romania,2013,LPG,false,195000
+Romania,2013,CNG,false,384
+Romania,2014,Battery electric,true,59
+Romania,2014,Plug-in hybrid,true,20
+Romania,2014,LPG,false,190000
+Romania,2014,CNG,false,512
+Romania,2015,Battery electric,true,104
+Romania,2015,Plug-in hybrid,true,59
+Romania,2015,LPG,false,190000
+Romania,2015,CNG,false,753
+Romania,2016,Battery electric,true,177
+Romania,2016,Plug-in hybrid,true,147
+Romania,2016,LPG,false,190000
+Romania,2016,CNG,false,693
+Romania,2017,Battery electric,true,427
+Romania,2017,Plug-in hybrid,true,278
+Romania,2017,LPG,false,220000
+Romania,2017,CNG,false,608
+Romania,2018,Battery electric,true,908
+Romania,2018,Plug-in hybrid,true,510
+Romania,2018,LPG,false,250002
+Romania,2018,CNG,false,245
+Romania,2019,Battery electric,true,2776
+Romania,2019,Plug-in hybrid,true,798
+Romania,2019,LPG,false,238917
+Romania,2019,CNG,false,305
+Romania,2020,Battery electric,true,5643
+Romania,2020,Plug-in hybrid,true,1847
+Romania,2020,LPG,false,236249
+Romania,2020,CNG,false,370
+Romania,2021,Battery electric,true,11994
+Romania,2021,Plug-in hybrid,true,4844
+Romania,2021,LPG,false,229022
+Romania,2021,CNG,false,370
+Romania,2022,Battery electric,true,23644
+Romania,2022,Plug-in hybrid,true,8329
+Romania,2022,LPG,false,222156
+Romania,2022,CNG,false,370
+Romania,2023,Battery electric,true,38798
+Romania,2023,Plug-in hybrid,true,10215
+Romania,2023,LPG,false,231430
+Romania,2023,CNG,false,366
+Romania,2024,Battery electric,true,51275
+Romania,2024,Plug-in hybrid,true,16910
+Romania,2024,LPG,false,247807
+Romania,2024,CNG,false,362
+Romania,2025,Battery electric,true,59513
+Romania,2025,Plug-in hybrid,true,19766
+Romania,2025,LPG,false,265890
+Romania,2025,CNG,false,340
+Romania,2026,Battery electric,true,68261
+Romania,2026,Plug-in hybrid,true,31443
+Romania,2026,Hydrogen,false,0
+Romania,2026,LPG,false,276740
+Romania,2026,CNG,false,336
+Romania,2026,LNG,false,0
+Slovakia,2008,LPG,false,0
+Slovakia,2009,LPG,false,1400
+Slovakia,2010,LPG,false,2800
+Slovakia,2011,Battery electric,true,25
+Slovakia,2011,Plug-in hybrid,true,17
+Slovakia,2011,LPG,false,40000
+Slovakia,2012,Battery electric,true,26
+Slovakia,2012,Plug-in hybrid,true,17
+Slovakia,2012,LPG,false,43000
+Slovakia,2012,CNG,false,900
+Slovakia,2013,Battery electric,true,50
+Slovakia,2013,LPG,false,43000
+Slovakia,2013,CNG,false,1100
+Slovakia,2014,Battery electric,true,113
+Slovakia,2014,Plug-in hybrid,true,88
+Slovakia,2014,LPG,false,45600
+Slovakia,2014,CNG,false,1170
+Slovakia,2015,Battery electric,true,143
+Slovakia,2015,Plug-in hybrid,true,156
+Slovakia,2015,LPG,false,45600
+Slovakia,2015,CNG,false,1534
+Slovakia,2016,Battery electric,true,209
+Slovakia,2016,Plug-in hybrid,true,156
+Slovakia,2016,LPG,false,48391
+Slovakia,2016,CNG,false,1605
+Slovakia,2017,Battery electric,true,421
+Slovakia,2017,Plug-in hybrid,true,345
+Slovakia,2017,LPG,false,50645
+Slovakia,2017,CNG,false,1817
+Slovakia,2018,Battery electric,true,875
+Slovakia,2018,Plug-in hybrid,true,620
+Slovakia,2018,LPG,false,52208
+Slovakia,2018,CNG,false,2190
+Slovakia,2019,Battery electric,true,1041
+Slovakia,2019,Plug-in hybrid,true,826
+Slovakia,2019,LPG,false,53883
+Slovakia,2019,CNG,false,2408
+Slovakia,2020,Battery electric,true,1967
+Slovakia,2020,Plug-in hybrid,true,1643
+Slovakia,2020,LPG,false,52954
+Slovakia,2020,CNG,false,2952
+Slovakia,2021,Battery electric,true,3147
+Slovakia,2021,Plug-in hybrid,true,2655
+Slovakia,2021,Hydrogen,false,2
+Slovakia,2021,LPG,false,50858
+Slovakia,2021,CNG,false,3019
+Slovakia,2022,Battery electric,true,4705
+Slovakia,2022,Plug-in hybrid,true,4215
+Slovakia,2022,Hydrogen,false,3
+Slovakia,2022,LPG,false,50274
+Slovakia,2022,CNG,false,3376
+Slovakia,2023,Battery electric,true,8317
+Slovakia,2023,Plug-in hybrid,true,7145
+Slovakia,2023,Hydrogen,false,3
+Slovakia,2023,LPG,false,50793
+Slovakia,2023,CNG,false,3779
+Slovakia,2024,Battery electric,true,15491
+Slovakia,2024,Plug-in hybrid,true,10908
+Slovakia,2024,LPG,false,52535
+Slovakia,2024,CNG,false,3320
+Slovakia,2025,Battery electric,true,20315
+Slovakia,2025,Plug-in hybrid,true,14217
+Slovakia,2025,Hydrogen,false,1
+Slovakia,2025,LPG,false,53623
+Slovakia,2025,CNG,false,3311
+Slovakia,2026,Battery electric,true,32084
+Slovakia,2026,Plug-in hybrid,true,17437
+Slovakia,2026,Hydrogen,false,1
+Slovakia,2026,LPG,false,54584
+Slovakia,2026,CNG,false,3278
+Slovakia,2026,LNG,false,0
+Slovenia,2008,LPG,false,2000
+Slovenia,2009,LPG,false,3000
+Slovenia,2010,LPG,false,4000
+Slovenia,2011,LPG,false,5500
+Slovenia,2012,Battery electric,true,12
+Slovenia,2012,LPG,false,6000
+Slovenia,2012,CNG,false,48
+Slovenia,2013,Battery electric,true,29
+Slovenia,2013,Plug-in hybrid,true,10
+Slovenia,2013,LPG,false,7000
+Slovenia,2013,CNG,false,29
+Slovenia,2014,Battery electric,true,151
+Slovenia,2014,Plug-in hybrid,true,20
+Slovenia,2014,LPG,false,7710
+Slovenia,2014,CNG,false,154
+Slovenia,2015,Battery electric,true,326
+Slovenia,2015,Plug-in hybrid,true,55
+Slovenia,2015,LPG,false,8996
+Slovenia,2015,CNG,false,211
+Slovenia,2016,Battery electric,true,520
+Slovenia,2016,Plug-in hybrid,true,140
+Slovenia,2016,LPG,false,9852
+Slovenia,2016,CNG,false,239
+Slovenia,2017,Battery electric,true,901
+Slovenia,2017,Plug-in hybrid,true,329
+Slovenia,2017,LPG,false,10423
+Slovenia,2017,CNG,false,338
+Slovenia,2018,Battery electric,true,1432
+Slovenia,2018,Plug-in hybrid,true,580
+Slovenia,2018,LPG,false,10670
+Slovenia,2018,CNG,false,379
+Slovenia,2019,Battery electric,true,2163
+Slovenia,2019,Plug-in hybrid,true,659
+Slovenia,2019,LPG,false,10308
+Slovenia,2019,CNG,false,443
+Slovenia,2020,Battery electric,true,3868
+Slovenia,2020,Plug-in hybrid,true,792
+Slovenia,2020,LPG,false,9804
+Slovenia,2020,CNG,false,522
+Slovenia,2021,Battery electric,true,5681
+Slovenia,2021,Plug-in hybrid,true,1088
+Slovenia,2021,LPG,false,9687
+Slovenia,2021,CNG,false,569
+Slovenia,2022,Battery electric,true,8317
+Slovenia,2022,Plug-in hybrid,true,1546
+Slovenia,2022,LPG,false,9775
+Slovenia,2022,CNG,false,618
+Slovenia,2023,Battery electric,true,13203
+Slovenia,2023,Plug-in hybrid,true,2523
+Slovenia,2023,LPG,false,9434
+Slovenia,2023,CNG,false,673
+Slovenia,2024,Battery electric,true,17516
+Slovenia,2024,Plug-in hybrid,true,3223
+Slovenia,2024,LPG,false,8906
+Slovenia,2024,CNG,false,691
+Slovenia,2025,Battery electric,true,23310
+Slovenia,2025,Plug-in hybrid,true,5259
+Slovenia,2025,LPG,false,9411
+Slovenia,2025,CNG,false,311
+Slovenia,2026,Battery electric,true,33978
+Slovenia,2026,Plug-in hybrid,true,7328
+Slovenia,2026,Hydrogen,false,0
+Slovenia,2026,LPG,false,9919
+Slovenia,2026,CNG,false,308
+Slovenia,2026,LNG,false,0
+Spain,2011,Battery electric,true,568
+Spain,2012,Battery electric,true,1023
+Spain,2012,Plug-in hybrid,true,109
+Spain,2012,LPG,false,273
+Spain,2012,CNG,false,19
+Spain,2013,Battery electric,true,2021
+Spain,2013,Plug-in hybrid,true,190
+Spain,2013,LPG,false,975
+Spain,2013,CNG,false,113
+Spain,2014,Battery electric,true,4154
+Spain,2014,Plug-in hybrid,true,612
+Spain,2014,LPG,false,2201
+Spain,2014,CNG,false,279
+Spain,2015,Battery electric,true,7172
+Spain,2015,Plug-in hybrid,true,1368
+Spain,2015,LPG,false,5335
+Spain,2015,CNG,false,850
+Spain,2016,Battery electric,true,7846
+Spain,2016,Plug-in hybrid,true,3131
+Spain,2016,LPG,false,14718
+Spain,2016,CNG,false,1845
+Spain,2017,Battery electric,true,12639
+Spain,2017,Plug-in hybrid,true,6583
+Spain,2017,LPG,false,20354
+Spain,2017,CNG,false,3505
+Spain,2018,Battery electric,true,20624
+Spain,2018,Plug-in hybrid,true,12295
+Spain,2018,Hydrogen,false,1
+Spain,2018,LPG,false,40989
+Spain,2018,CNG,false,8211
+Spain,2019,Battery electric,true,32500
+Spain,2019,Plug-in hybrid,true,19730
+Spain,2019,Hydrogen,false,2
+Spain,2019,LPG,false,60994
+Spain,2019,CNG,false,15597
+Spain,2020,Battery electric,true,51140
+Spain,2020,Plug-in hybrid,true,43489
+Spain,2020,Hydrogen,false,9
+Spain,2020,LPG,false,64837
+Spain,2020,CNG,false,20889
+Spain,2021,Battery electric,true,76581
+Spain,2021,Plug-in hybrid,true,81366
+Spain,2021,Hydrogen,false,19
+Spain,2021,LPG,false,66784
+Spain,2021,CNG,false,21963
+Spain,2022,Battery electric,true,109304
+Spain,2022,Plug-in hybrid,true,121333
+Spain,2022,Hydrogen,false,23
+Spain,2022,LPG,false,83564
+Spain,2022,CNG,false,22588
+Spain,2023,Battery electric,true,171935
+Spain,2023,Plug-in hybrid,true,180302
+Spain,2023,Hydrogen,false,24
+Spain,2023,LPG,false,123029
+Spain,2023,CNG,false,22469
+Spain,2024,Battery electric,true,210777
+Spain,2024,Plug-in hybrid,true,235662
+Spain,2024,Hydrogen,false,118
+Spain,2024,LPG,false,172303
+Spain,2024,CNG,false,22510
+Spain,2025,Battery electric,true,317773
+Spain,2025,Plug-in hybrid,true,362417
+Spain,2025,Hydrogen,false,118
+Spain,2025,LPG,false,219514
+Spain,2025,CNG,false,22436
+Spain,2026,Battery electric,true,425434
+Spain,2026,Plug-in hybrid,true,446232
+Spain,2026,Hydrogen,false,118
+Spain,2026,LPG,false,253270
+Spain,2026,CNG,false,22195
+Spain,2026,LNG,false,0
+Sweden,2008,Battery electric,true,285
+Sweden,2008,LPG,false,300
+Sweden,2008,CNG,false,16000
+Sweden,2009,Battery electric,true,309
+Sweden,2009,LPG,false,400
+Sweden,2009,CNG,false,22000
+Sweden,2010,Battery electric,true,323
+Sweden,2010,LPG,false,350
+Sweden,2010,CNG,false,30000
+Sweden,2011,Battery electric,true,481
+Sweden,2011,LPG,false,486
+Sweden,2011,CNG,false,36000
+Sweden,2012,Battery electric,true,969
+Sweden,2012,Plug-in hybrid,true,651
+Sweden,2012,LPG,false,486
+Sweden,2012,CNG,false,42000
+Sweden,2013,Battery electric,true,1558
+Sweden,2013,Plug-in hybrid,true,1637
+Sweden,2013,LPG,false,31
+Sweden,2013,CNG,false,41010
+Sweden,2014,Battery electric,true,3005
+Sweden,2014,Plug-in hybrid,true,4922
+Sweden,2014,LPG,false,39
+Sweden,2014,CNG,false,43966
+Sweden,2015,Battery electric,true,6009
+Sweden,2015,Plug-in hybrid,true,9776
+Sweden,2015,Hydrogen,false,3
+Sweden,2015,LPG,false,36
+Sweden,2015,CNG,false,46819
+Sweden,2016,Battery electric,true,9084
+Sweden,2016,Plug-in hybrid,true,18832
+Sweden,2016,Hydrogen,false,22
+Sweden,2016,LPG,false,28
+Sweden,2016,CNG,false,47996
+Sweden,2017,Battery electric,true,12981
+Sweden,2017,Plug-in hybrid,true,32253
+Sweden,2017,Hydrogen,false,36
+Sweden,2017,LPG,false,23
+Sweden,2017,CNG,false,48428
+Sweden,2018,Battery electric,true,19325
+Sweden,2018,Plug-in hybrid,true,49394
+Sweden,2018,Hydrogen,false,41
+Sweden,2018,LPG,false,22
+Sweden,2018,CNG,false,50829
+Sweden,2019,Battery electric,true,34289
+Sweden,2019,Plug-in hybrid,true,66613
+Sweden,2019,Hydrogen,false,42
+Sweden,2019,LPG,false,20
+Sweden,2019,CNG,false,50330
+Sweden,2020,Battery electric,true,61650
+Sweden,2020,Plug-in hybrid,true,122294
+Sweden,2020,Hydrogen,false,39
+Sweden,2020,LPG,false,17
+Sweden,2020,CNG,false,52908
+Sweden,2021,Battery electric,true,118573
+Sweden,2021,Plug-in hybrid,true,189510
+Sweden,2021,Hydrogen,false,44
+Sweden,2021,LPG,false,19
+Sweden,2021,CNG,false,52544
+Sweden,2022,Battery electric,true,210926
+Sweden,2022,Plug-in hybrid,true,239558
+Sweden,2022,Hydrogen,false,42
+Sweden,2022,LPG,false,19
+Sweden,2022,CNG,false,48926
+Sweden,2023,Battery electric,true,312548
+Sweden,2023,Plug-in hybrid,true,272370
+Sweden,2023,Hydrogen,false,44
+Sweden,2023,LPG,false,17
+Sweden,2023,CNG,false,44503
+Sweden,2024,Battery electric,true,386483
+Sweden,2024,Plug-in hybrid,true,314187
+Sweden,2024,Hydrogen,false,46
+Sweden,2024,LPG,false,15
+Sweden,2024,CNG,false,41419
+Sweden,2025,Battery electric,true,468278
+Sweden,2025,Plug-in hybrid,true,376052
+Sweden,2025,Hydrogen,false,46
+Sweden,2025,LPG,false,15
+Sweden,2025,CNG,false,37814
+Sweden,2026,Battery electric,true,567010
+Sweden,2026,Plug-in hybrid,true,428358
+Sweden,2026,Hydrogen,false,46
+Sweden,2026,LPG,false,14
+Sweden,2026,CNG,false,38023
+Sweden,2026,LNG,false,0
